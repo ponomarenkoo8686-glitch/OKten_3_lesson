@@ -1,0 +1,70 @@
+body { 
+background-color: #7b7474;
+margin: 30px;
+}
+h1 {
+    color: #c61616;
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+#section-1 {
+    background-color: #c47f09;
+    padding: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 380px;
+
+}
+#section-2 {
+    background-color: #2bc409;
+    padding: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 380px;
+
+}
+#section-3 {
+    background-color: #c47f09;
+    padding: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 380px;
+
+}
+#section-4 {
+    background-color: #2bc409;
+    padding: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 380px;
+}
+#section-5 {
+    background-color: #c47f09;
+    padding: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 380px;
+
+}
+#section-6 {
+    background-color: #c442d6;
+    padding: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 380px;
+}
+#section-7 {
+    background-color: #c442d6;
+    padding: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 380px;
+}
